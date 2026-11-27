@@ -1,0 +1,26 @@
+{
+"TEXT": [
+"Et si tu tombais dans un orage pendant quarante minutes? C'est arrivé à un vrai pilote, William Rankin.",
+"Juillet mille neuf cent cinquante neuf, aux États-Unis. Il vole à quatorze kilomètres de haut, au-dessus d'un orage géant.",
+"Soudain, son moteur lâche. Il doit s'éjecter, sans combinaison spéciale, par moins cinquante degrés!",
+"Le froid lui gèle la peau, son ventre gonfle d'un coup. Puis il plonge dans le nuage noir.",
+"Son parachute s'ouvre trop tôt, trompé par la tempête. Des vents violents le renvoient vers le haut, encore et encore!",
+"La grêle le frappe. Des éclairs géants passent tout près. Le tonnerre fait vibrer tout son corps.",
+"Il pleut si fort qu'il doit retenir son souffle pour ne pas se noyer, en plein ciel!",
+"Après environ quarante minutes, il sort enfin du nuage et finit dans un arbre. Sa tête cogne le tronc, mais il a un casque.",
+"Gelé et couvert de bleus, il marche jusqu'à une route. Une voiture finit par s'arrêter: il est sauvé!",
+"Il en a même écrit un livre. Et toi, tu oserais reprendre l'avion?"
+],
+"CAPS": [
+["ET SI TU","[TOMBAIS] DANS","UN [ORAGE]","PENDANT [QUARANTE]","[MINUTES?]","C'EST ARRIVÉ","À UN VRAI","[PILOTE,]","WILLIAM [RANKIN.]"],
+["[JUILLET] MILLE","NEUF CENT","CINQUANTE NEUF,","AUX [ÉTATS-UNIS.]","IL VOLE À","[QUATORZE]","[KILOMÈTRES]","DE HAUT,","AU-DESSUS","D'UN [ORAGE] [GÉANT.]"],
+["SOUDAIN,","SON [MOTEUR] LÂCHE.","IL DOIT","[S'ÉJECTER,]","SANS COMBINAISON","SPÉCIALE,","PAR MOINS","[CINQUANTE]","[DEGRÉS!]"],
+["LE [FROID] LUI","GÈLE LA PEAU,","SON [VENTRE]","[GONFLE] D'UN COUP.","PUIS IL PLONGE","DANS LE","[NUAGE] [NOIR.]"],
+["SON [PARACHUTE]","S'OUVRE","[TROP] [TÔT,]","TROMPÉ PAR","LA [TEMPÊTE.]","DES [VENTS]","VIOLENTS LE","RENVOIENT","VERS LE [HAUT,]","ENCORE","ET [ENCORE!]"],
+["LA [GRÊLE]","LE FRAPPE.","DES [ÉCLAIRS]","GÉANTS PASSENT","TOUT PRÈS.","LE [TONNERRE]","FAIT [VIBRER]","TOUT SON CORPS."],
+["IL [PLEUT]","SI FORT","QU'IL DOIT","[RETENIR] SON","[SOUFFLE] POUR","NE PAS SE","[NOYER,]","EN PLEIN [CIEL!]"],
+["APRÈS ENVIRON","[QUARANTE]","[MINUTES,]","IL SORT ENFIN","DU NUAGE ET","FINIT DANS","UN [ARBRE.]","SA TÊTE COGNE","LE TRONC,","MAIS IL A","UN [CASQUE.]"],
+["[GELÉ] ET","COUVERT DE [BLEUS,]","IL MARCHE","JUSQU'À","UNE [ROUTE.]","UNE [VOITURE]","FINIT PAR","S'ARRÊTER:","IL EST [SAUVÉ!]"],
+["IL EN A","MÊME ÉCRIT","UN [LIVRE.]","ET TOI,","TU [OSERAIS]","REPRENDRE","[L'AVION?]"]
+]
+}
